@@ -8,6 +8,7 @@ This project is an interactive sales performance dashboard built using Microsoft
 and interactive report. To allows the sales team and leadership move away from slow, manual reporting and instead explore sales performance in real-time, 
 slicing and dicing the data with simple clicks.
 The dashboard is structured into two main sections: a high-level Sales Overview and a granular Product Details page
+
 Main KPIs:- 
 There are four key metrics that give an instant summary of performance:
 o	Total Sales: The overall revenue generated.
