@@ -1,6 +1,6 @@
 Topic :: "Interactive Sales Performance Dashboard"
 
-(Problem Statement)- aa sales team and leadership needs a real time accurate insight into performance across region, categories and time period 
+(Problem Statement)- A sales team and leadership needs a real time accurate insight into performance across region, categories and time period 
 but manual repoting makes the process slow and inconsistance.
 
 Objective:-
